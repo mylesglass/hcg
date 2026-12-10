@@ -7,12 +7,23 @@
       "days": [
         {
           "monday": true,
+          "tuesday": false,
+          "wednesday": false
+        }
+      ],
+      "time": "3:30 - 4:20",
+      "cost": "$144",
+      "detail": "Fees include Gymnastics NZ's recreational member fee of $11.20, and HCG's quarterly membership of $5 "
+    },
+    {
+      "days": [
+        {
           "tuesday": true,
           "wednesday": true
         }
       ],
       "time": "3:30 - 4:20",
-      "cost": "$171",
+      "cost": "175",
       "detail": "Fees include Gymnastics NZ's recreational member fee of $11.20, and HCG's quarterly membership of $5 "
     }
   ],

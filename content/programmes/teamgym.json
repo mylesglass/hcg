@@ -6,23 +6,13 @@
     {
       "days": [
         {
-          "sunday": true
-        }
-      ],
-      "time": "2:30 - 4:30 PM",
-      "cost": "$251",
-      "detail": "Novice & Junior. Fees include Gymnastics NZ's recreational member fee of $11.20, and HCG's quarterly membership of $5 "
-    },
-    {
-      "days": [
-        {
           "thursday": true,
           "sunday": true
         }
       ],
       "time": "4:30 - 6:30PM",
-      "cost": "$356",
-      "detail": "Intermediate & Advanced. Fees include Gymnastics NZ's recreational member fee of $11.20, and HCG's quarterly membership of $5 "
+      "cost": "$369",
+      "detail": "Intermediate & Advanced. Fees include Gymnastics NZ's recreational member fee of $11.88, and HCG's quarterly membership of $10 "
     }
   ],
   "category": "Intermediate",
